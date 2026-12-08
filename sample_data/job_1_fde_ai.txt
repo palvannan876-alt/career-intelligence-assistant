@@ -1,0 +1,19 @@
+Forward Deployed AI Engineer — Newpage Solutions
+
+About the Role
+We are looking for a Forward Deployed Engineer to partner directly with enterprise customers and ship production AI applications rapidly.
+
+Responsibilities
+- Build full-stack conversational AI assistants using Python (FastAPI) and React / Next.js.
+- Design RAG pipelines with chunking, hybrid retrieval, prompt engineering, guardrails, and observability.
+- Deploy containerized AI services to AWS or GCP and iterate closely with customer stakeholders.
+
+Required Qualifications
+- 3+ years of experience in Python and TypeScript/React or Next.js.
+- Hands-on experience building FastAPI REST APIs and RAG / LLM workflows.
+- Solid understanding of Docker, PostgreSQL, CI/CD, and Observability.
+- Strong customer-facing communication and pragmatic trade-off decision making.
+
+Preferred Qualifications
+- Experience with Kubernetes, Terraform, or Cloudflare Workers.
+- Familiarity with pgvector or Qdrant in multi-tenant environments.

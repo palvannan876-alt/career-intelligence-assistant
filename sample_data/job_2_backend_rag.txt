@@ -1,0 +1,19 @@
+Senior Backend & RAG Platform Engineer — ScaleVector AI
+
+Role Overview
+Join our core platform team building multi-tenant retrieval infrastructure and low-latency inference pipelines.
+
+Responsibilities
+- Architect distributed ingestion pipelines using Kafka, Python, and Kubernetes.
+- Optimize vector search across pgvector and Qdrant clusters for sub-50ms p95 retrieval.
+- Build automated RAG evaluation harnesses and production observability dashboards.
+
+Required Qualifications
+- 4+ years building backend systems in Python or Go.
+- Production experience with Kubernetes, Kafka, Terraform, and PostgreSQL.
+- Deep experience with RAG, LLMs, pgvector, and Observability.
+- Strong System Design and Microservices fundamentals.
+
+Preferred Qualifications
+- Hands-on experience with PyTorch model fine-tuning or custom GraphQL gateways.
+- Experience running workloads on GCP.

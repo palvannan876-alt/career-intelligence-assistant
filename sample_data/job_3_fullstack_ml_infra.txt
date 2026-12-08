@@ -1,0 +1,17 @@
+Full-Stack Cloud & ML Infrastructure Engineer — VertexOps
+
+About the Role
+Build developer-facing control planes for ML training, deployment, and cluster monitoring.
+
+Responsibilities
+- Build responsive dashboards in Next.js, TypeScript, and Tailwind CSS backed by GraphQL and REST APIs.
+- Provision multi-region cloud infrastructure with Terraform, Kubernetes, and AWS or Azure.
+- Integrate PyTorch training telemetry and Prometheus/Grafana observability views.
+
+Required Qualifications
+- Proficiency in TypeScript, React, Next.js, and Tailwind CSS.
+- Experience with Python, Docker, Kubernetes, and Terraform.
+- Familiarity with AWS or Azure, CI/CD, and GraphQL.
+
+Preferred Qualifications
+- Experience with Rust performance tooling or MongoDB.
