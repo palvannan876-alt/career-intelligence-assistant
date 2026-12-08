@@ -123,4 +123,3 @@ To scale this prototype for multi-tenant production traffic:
 ### Application Workspace & Live RAG Trace Inspector
 ![Career Intelligence Assistant Workspace](docs/screenshots/career-intelligence-workspace.png)
 
-- **Loom Video Walkthrough:** `[TODO — Paste your Loom recording link here]`
