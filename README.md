@@ -123,3 +123,5 @@ To scale this prototype for multi-tenant production traffic:
 ### Application Workspace & Live RAG Trace Inspector
 ![Career Intelligence Assistant Workspace](docs/screenshots/career-intelligence-workspace.png)
 
+### Demo Video
+https://drive.google.com/file/d/1tHFanuniN8auzNMExRzT7yVA7U89QKWI/view?usp=drive_link
